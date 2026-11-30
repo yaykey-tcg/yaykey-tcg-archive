@@ -5,6 +5,7 @@ yaykey-tcg-archive
 ## YAYKEY articles
 
 <!-- YAYKEY outreach index -->
+- <!-- 2026-11-16T11:59:59.999999+00:00 --> 2026-11-15 · [What Is PSA Authentic Altered? Reading the Altered Label on a Lone-Survivor Fangio Rookie Card at Auction](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/psa-authentic-altered-fangio-rookie-explained-4036e6885a.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/psa-authentic-altered-fangio-rookie-explained/>)
 - <!-- 2026-11-16T11:59:59.999999+00:00 --> 2026-11-15 · [Trading Card Humidity Control: Symptom Grading and Handling of Moisture Warping](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/prevent-trading-card-warping-humidity-control-466a840c87.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/prevent-trading-card-warping-humidity-control/>)
 - <!-- 2026-11-16T11:59:59.999999+00:00 --> 2026-11-15 · [PSA 7 White Line: Slab Glare or Card Surface Mark | YAYKEY](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/psa-7-slab-glare-whitening-14fb785123.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/psa-7-slab-glare-whitening/>)
 - <!-- 2026-11-16T11:59:59.999999+00:00 --> 2026-11-15 · [Mega Rayquaza SIR Falls Below $300: Delta Reign Single-Card Price Pullback Analysis](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/mega-rayquaza-sir-price-pullback-delta-reign-triage-4b6f568293.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/mega-rayquaza-sir-price-pullback-delta-reign-triage/>)
