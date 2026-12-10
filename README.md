@@ -5,6 +5,7 @@ yaykey-tcg-archive
 ## YAYKEY articles
 
 <!-- YAYKEY outreach index -->
+- <!-- 2026-11-17T11:59:59.999999+00:00 --> 2026-11-16 · [Why Card-Surface Micro-Pressing and Cleaning Are Judged as Alteration: Raking-Light Fiber Collapse and N5 Altered Stock](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/card-surface-pressing-cleaning-fiber-collapse-n5-be86e83d23.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/card-surface-pressing-cleaning-fiber-collapse-n5/>)
 - <!-- 2026-11-17T11:59:59.999999+00:00 --> 2026-11-16 · [Secondhand Card Receipt Evidence SOP: Unboxing Video, Macro Same-Frame Photos, and Platform Submission Order](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/secondhand-card-unboxing-evidence-sop-e67c6a2f07.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/secondhand-card-unboxing-evidence-sop/>)
 - <!-- 2026-11-17T11:59:59.999999+00:00 --> 2026-11-16 · [Resealed Booster Box Scam: Air-Box Risk and Inspection Logic Behind Out-of-Print Booster Box Premiums](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/resealed-booster-box-air-box-premium-risk-ec93b01c99.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/resealed-booster-box-air-box-premium-risk/>)
 - <!-- 2026-11-17T11:59:59.999999+00:00 --> 2026-11-16 · [Rayquaza SIR and Groudon IR: Launch Premium Digestion](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/rayquaza-groudon-premium-digestion-845c7a9829.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/rayquaza-groudon-premium-digestion/>)
