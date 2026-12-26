@@ -5,6 +5,7 @@ yaykey-tcg-archive
 ## YAYKEY articles
 
 <!-- YAYKEY outreach index -->
+- <!-- 2026-11-20T11:59:59.999999+00:00 --> 2026-11-19 · [MTG Star Trek Crossover Single-Card Weekly Price Spikes](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/mtg-star-trek-price-spikes-5c919c101b.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/mtg-star-trek-price-spikes/>)
 - <!-- 2026-11-19T11:59:59.999999+00:00 --> 2026-11-18 · [Screw-Down Case Card Compression: Grading Submission Costs](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/screw-down-case-grading-submission-44dd9b55b7.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/screw-down-case-grading-submission/>)
 - <!-- 2026-11-19T11:59:59.999999+00:00 --> 2026-11-18 · [Pokémon card event guide: badges, magnets, Promo Pack C](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/pokemon-promo-badge-season-5fbf1ba52c.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/pokemon-promo-badge-season/>)
 - <!-- 2026-11-19T11:59:59.999999+00:00 --> 2026-11-18 · [Pokémon Hype Cards and Event Badges: Collector Risk Guide](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/pokemon-hype-card-badge-risk-b090d736c1.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/pokemon-hype-card-badge-risk/>)
