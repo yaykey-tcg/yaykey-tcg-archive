@@ -5,6 +5,7 @@ yaykey-tcg-archive
 ## YAYKEY articles
 
 <!-- YAYKEY outreach index -->
+- <!-- 2026-11-20T11:59:59.999999+00:00 --> 2026-11-19 · [Union Arena BLEACH Thousand-Year Blood War Vol.3 Box Configuration](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/union-arena-bleach-vol3-config-16002a3f97.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/union-arena-bleach-vol3-config/>)
 - <!-- 2026-11-20T11:59:59.999999+00:00 --> 2026-11-19 · [Star Wars Unlimited Icons 2027 Edition Box Configurations](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/star-wars-unlimited-icons-2027-d3a83740be.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/star-wars-unlimited-icons-2027/>)
 - <!-- 2026-11-20T11:59:59.999999+00:00 --> 2026-11-19 · [Riftbound Radiance Ultimate Rare Pull Rate and Pack Config](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/riftbound-radiance-ultimate-rare-config-4597e7b096.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/riftbound-radiance-ultimate-rare-config/>)
 - <!-- 2026-11-20T11:59:59.999999+00:00 --> 2026-11-19 · [Prismatic Evolutions ETB Black Friday Price Drop | YAYKEY](<https://yaykey-tcg.github.io/yaykey-tcg-archive/articles/prismatic-evolutions-etb-black-friday-83c8f511dc.html>) · [Original on YAYKEY](<https://www.yaykey.com/en/knowledge/prismatic-evolutions-etb-black-friday/>)
